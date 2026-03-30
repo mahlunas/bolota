@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&display=swap');
+
+:root{
+    --cor-marrom: #662521;
+    --cor-coffee: #391F12;
+    --cor-marrom-claro: #7D4C2C;
+    --cor-verde-claro: #8C7530;
+    --cor-verde-escuro: #544B2E;
+    --cor-laranja: #B54D26;
+    --cor-creme: #E5D0A5;
+    --cor-bege: #C6A884;
+    --fonte-alternativa: "Galindo";
+    --fonte-padrão: "Lexend";
+}
+
+body{
+    font-family: var(--fonte-padrão);
+    font-size: 200;
+    background-color: var(--cor-marrom);
+    color: var(--cor-creme)
+}
